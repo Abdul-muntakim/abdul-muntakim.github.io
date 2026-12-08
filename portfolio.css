@@ -250,3 +250,6 @@ footer{padding:36px 0;background:#1c3b32;color:#c9d6c6;font-size:.8125rem}
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition-duration:.01ms!important}
 }
+@media(min-width:1101px){.education{grid-template-columns:repeat(3,1fr)}#projects .insights{grid-template-columns:repeat(2,1fr)}}
+.connect .lead a{color:#f3f4e6;text-decoration-color:#8ba38a;text-underline-offset:3px}
+.foot a{color:inherit;text-underline-offset:3px}

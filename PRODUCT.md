@@ -29,7 +29,7 @@ Pairs hands-on trainee accounting experience (Emulous Accounting) with client-fa
 - Pages: portfolio (`index.html`), online CV with print layout (`cv.html`), insights articles on IR35, Corporation Tax and Making Tax Digital for Income Tax.
 - Static site published on GitHub Pages; animation source in `src/effects.js` is built to `effects.js` with `npm run build`.
 - Search visibility matters: keep structured data (schema.org Person/WebSite), page titles, `sitemap.xml` and `robots.txt` accurate.
-- Primary call to action is LinkedIn: https://www.linkedin.com/in/abdul-muntakim-84625932b
+- Primary calls to action: email (abdulmuntakim10@gmail.com) and LinkedIn (https://www.linkedin.com/in/abdul-muntakim-84625932b)
 
 ## Brand Commitments
 
@@ -38,10 +38,13 @@ Pairs hands-on trainee accounting experience (Emulous Accounting) with client-fa
 
 ## Evidence on Hand
 
-- Experience: Trainee Accountant at Emulous Accounting (London); Event Steward at Wembley Stadium.
+- Experience: Event Steward at Wembley Stadium (Apr 2026 – present); Trainee Accountant at Emulous Accounting, London (Jun – Sep 2026).
+- Studying: BSc (Hons) Finance and Accounting, ARU London, full-time from January 2027 (lectures two days a week). Seeking part-time or temporary finance roles.
+- Project: Overdue Accounts Finder (Python, Companies House API, Excel/CSV export).
+- Contact: abdulmuntakim10@gmail.com
 - Education: The Compton School, A-Level Accounting (C), BTEC Business (DD), GCSEs as listed on the site.
 - Programmes (2025): KPMG Virtual Work Experience, Forvis Mazars workshop, RSM Accounting Insight; also attended a PwC degree-programme event and a Get Into Accounting event.
-- Goal: progress through ACCA to become a Chartered Certified Accountant.
+- Goal: qualify through AAT and then ACCA to become a Chartered Certified Accountant.
 - Absent and must not be fabricated: testimonials, references, client names, results, figures, awards, qualifications or employer endorsements beyond what is listed above.
 
 ## Product Principles
