@@ -38,7 +38,7 @@ Pairs hands-on trainee accounting experience (Emulous Accounting) with client-fa
 
 ## Evidence on Hand
 
-- Experience: Event Steward at Wembley Stadium (Apr 2026 – present); Trainee Accountant at Emulous Accounting, London (Jun – Sep 2026).
+- Experience: Event Steward at Wembley Stadium via Silver Supply Ltd (May 2026 – present, part-time); Trainee Accountant at Emulous Accounting, London (Jul – Sep 2026).
 - Studying: BSc (Hons) Finance and Accounting, ARU London, full-time from January 2027 (lectures two days a week). Seeking part-time or temporary finance roles.
 - Project: Overdue Accounts Finder (Python, Companies House API, Excel/CSV export).
 - Contact: abdulmuntakim10@gmail.com
