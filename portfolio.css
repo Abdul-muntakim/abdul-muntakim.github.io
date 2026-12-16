@@ -253,3 +253,34 @@ footer{padding:36px 0;background:#1c3b32;color:#c9d6c6;font-size:.8125rem}
 @media(min-width:1101px){.education{grid-template-columns:repeat(3,1fr)}#projects .insights{grid-template-columns:repeat(2,1fr)}}
 .connect .lead a{color:#f3f4e6;text-decoration-color:#8ba38a;text-underline-offset:3px}
 .foot a{color:inherit;text-underline-offset:3px}
+/* 3D hero centrepiece */
+.hero3d{position:absolute;inset:-24px -32px;width:calc(100% + 64px);height:calc(100% + 48px);display:block;transform:translateZ(40px);pointer-events:none}
+.has-3d .monogram,.has-3d .orbit,.has-3d .spark{opacity:0;visibility:hidden}
+.has-3d .hero3d{animation:fade3d 1.2s var(--ease-out,ease) both}
+@keyframes fade3d{from{opacity:0}to{opacity:1}}
+/* Certificates groups + verify links */
+.cert-group{font:500 .75rem/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:56px 0 0}
+.cert-group+.certs{margin-top:20px}
+.cert p strong{color:var(--ink,#23342b);font-weight:600}
+.cert .verify{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:.8125rem;font-weight:600;color:var(--green);text-decoration:none}
+.cert .verify:hover{text-decoration:underline;text-underline-offset:3px}
+.timeline .meta a{color:inherit;text-underline-offset:3px}
+.events a{color:var(--green);text-underline-offset:3px}
+@media(max-width:800px){.cert-group{margin-top:36px}}
+/* Web work page */
+.work-hero{padding:120px 0 40px}
+.work-hero .eyebrow{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#4b6447;font-weight:600}
+.work-hero h1{font:400 clamp(3rem,7vw,6rem)/1 var(--serif);letter-spacing:-.045em;margin:18px 0 0;max-width:12em}
+.work-hero h1 em{color:var(--green)}
+.work-list{padding-top:40px}
+.work-item{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.work-item:nth-child(even) .shot{order:2}
+.shot{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(22,52,40,.35);transition:transform .5s var(--ease-out),box-shadow .5s var(--ease-out)}
+.shot img{display:block;width:100%;height:auto}
+.shot:hover{transform:translateY(-6px);box-shadow:0 40px 70px -30px rgba(22,52,40,.45)}
+.work-copy h2{font-size:clamp(2rem,3.4vw,2.75rem);margin:12px 0 14px}
+.work-copy p{color:var(--muted);margin:0 0 20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 28px}
+.tags li{border:1px solid var(--line);border-radius:30px;padding:4px 12px;font-size:.75rem;color:var(--muted)}
+.work-links{display:flex!important;position:static!important;box-shadow:none!important;padding:0!important;border:0!important;background:none!important;gap:24px!important}
+@media(max-width:800px){.work-hero{padding:72px 0 16px}.work-item{grid-template-columns:1fr;gap:28px;padding:40px 0}.work-item:nth-child(even) .shot{order:0}.work-links a:first-child{display:none}}

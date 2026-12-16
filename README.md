@@ -6,6 +6,8 @@ Static personal portfolio, online CV and educational insights, published on GitH
 - `cv.html` and `cv.css`: online CV, including a browser print layout. `Abdul-Muntakim-CV.pdf` is generated from `cv.html` (A4, print styles) — regenerate it whenever the CV changes.
 - `og-image.png`: 1200×630 link-preview image used by LinkedIn, WhatsApp etc.
 - `404.html`: custom not-found page.
+- `src/hero3d.js` → `hero3d.js`: Three.js 3D bar-chart centrepiece in the hero identity card (CSS monogram is the fallback without WebGL).
+- `work.html` and `images/work/`: web & 3D design showcase. `concepts/halfpenny/` is a design concept (fictional brand) using `src/concept3d.js` → `concept3d.js`.
 - `insights/` and `reading.css`: educational articles, source links and author profiles.
 - `portfolio.js`: accessible mobile navigation and active section indicator.
 - `fonts/`: self-hosted Source Serif 4 variable font (SIL Open Font License, see `fonts/OFL.txt`) used for headings on every page.
